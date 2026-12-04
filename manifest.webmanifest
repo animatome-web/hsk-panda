@@ -1,0 +1,16 @@
+{
+  "name": "판다랑 HSK",
+  "short_name": "판다랑 HSK",
+  "description": "HSK 1~6급 중국어 단어·문장 학습",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff3f6",
+  "theme_color": "#ffd3df",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
